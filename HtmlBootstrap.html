@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Dashboard</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+  <style>
+    body {
+      background-color: #8cc3e1;
+    }
+
+    
+    #sidebar {
+      height: 100vh;
+      background: #343a40;
+      color: white;
+      position: fixed; 
+      width: 250px;
+    }
+
+    #sidebar a {
+      color: #adb5bd;
+      text-decoration: none;
+      display: block;
+      padding: 10px;
+    }
+
+    #sidebar a:hover {
+      background: #495057;
+      color: white;
+    }
+
+  
+    #main-content {
+      margin-left: 250px; 
+    }
+
+    .card {
+      border-radius: 10px;
+    }
+    td,a{
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container-fluid">
+  <div class="row">
+
+    
+    <div id="sidebar" class="p-3">
+      <h4>Student Management</h4>
+      <hr>
+      <a href="http://127.0.0.1:5500/HTML/HtmlDashboard.html">Dashboard</a>
+      <a href="http://127.0.0.1:5500/HTML/HtmlBootstrap.html#">Student</a>
+      <a href="http://127.0.0.1:5500/HTML/Htmlreport.html">Reports</a>
+    </div>
+
+    
+    <div id="main-content" class="p-4">
+
+    
+      <nav class="navbar mb-4">
+        <span class="navbar-brand">Management System :</span>
+      </nav>
+
+      
+      <div class="row">
+        <div class="col-md-4">
+          <div class="card p-3">
+            <h5>Total Students</h5>
+            <p>50</p>
+          </div>
+        </div>
+      </div>
+
+      
+      <table class="table mt-4">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Course</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Rohit</td>
+            <td>Java</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Rajesh</td>
+            <td>Python</td>
+          </tr> 
+          <tr>
+            <td>3</td>
+            <td>Sakthi</td>
+            <td>UI UX</td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td>Visvath</td>
+            <td>Cloud Computing</td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td>Vijay Karthik</td>
+            <td>Java Developer</td>
+          </tr>
+          <tr>
+            <td>6</td>
+            <td>Vishva</td>
+            <td>Full Stack</td>
+          </tr>
+          <tr>
+            <td>7</td>
+            <td>Siva Guru</td>
+            <td>Python Developer</td>
+          </tr>
+          <tr>
+            <td>8</td>
+            <td>Surya</td>
+            <td>Web Designing</td>
+          </tr>
+          <tr>
+            <td>9</td>
+            <td>Thangamani</td>
+            <td>Python</td></tr>
+          <tr><td>10</td><td>Thiru</td>
+            <td>Web Application</td>
+          </tr>
+          <tr>
+            <td>11</td>
+            <td>Raguram</td>
+            <td>Java Fullstack</td>
+          </tr>
+          <tr>
+            <td>12</td>
+            <td>Shabana</td>
+            <td>Java Fullstack</td>
+          </tr>
+          <tr>
+            <td>13</td>
+            <td>Munish</td>
+            <td>Java Fullstack</td>
+          </tr>
+          <tr>
+            <td>14</td>
+            <td>Thanser</td>
+            <td>Frontend Developer</td>
+          </tr>
+          <tr>
+            <td>15</td>
+            <td>Sountharya</td>
+            <td>Java Developer</td>
+          </tr>
+          <tr>
+            <td>16</td>
+            <td>Mian</td>
+            <td>Data Analytics</td>
+          </tr>
+          <tr>
+            <td>17</td>
+            <td>Lubna</td>
+            <td>Data Analytics</td>
+          </tr> 
+          <tr>
+            <td>18</td>
+            <td>Thakshitha</td>
+            <td>Data Analytics</td>
+          </tr>
+          <tr>
+            <td>19</td>
+            <td>Kishore</td>
+            <td>Java Developer</td>
+          </tr>
+          <tr>
+            <td>20</td>
+            <td>Pannerselvam</td>
+            <td>Python Fullstack</td>
+          </tr>
+          <tr>
+            <td>21</td>
+            <td>Hari Perumal</td>
+            <td>Backend Developer</td>
+          </tr>
+          <tr>
+            <td>22</td>
+            <td>Vishva</td>
+            <td>Full Stack</td>
+          </tr>
+          <tr>
+            <td>23</td>
+            <td>Siva Guru</td>
+            <td>Python Developer</td>
+          </tr>
+          <tr>
+            <td>24</td>
+            <td>Surya</td>
+            <td>Web Designing</td></tr>
+          <tr><td>25</td><td>Thangamani</td><td>Python</td></tr>
+        </tbody>
+      </table>
+
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
